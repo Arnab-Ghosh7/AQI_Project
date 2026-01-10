@@ -64,7 +64,7 @@ AQI_Project/
 ## Setup and Installation
 1.  **Clone the repository**:
     ```bash
-    git clone <repository-url>
+    git clone https://github.com/Arnab-Ghosh7/AQI_Project
     cd AQI_Project
     ```
 
